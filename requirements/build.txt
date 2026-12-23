@@ -1,0 +1,10 @@
+decord >= 0.4.1
+einops
+importlib_metadata
+matplotlib
+numpy<2
+opencv-contrib-python<4.12
+Pillow
+pytorchvideo
+scipy
+torch>=1.3

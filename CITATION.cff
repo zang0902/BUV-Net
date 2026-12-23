@@ -1,0 +1,94 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "BUV-Net: Video-based deep learning for breast cancer diagnosis using ultrasound in female patients across multiple centers"
+version: 1.0.0
+license: GPL-3.0-only
+repository-code: "https://github.com/zang0902/BUV-Net"
+authors:
+  - family-names: Huang
+    given-names: Ruobing
+  - family-names: Wu
+    given-names: Jiayi
+  - family-names: Tang
+    given-names: Guoxue
+  - family-names: Zeng
+    given-names: Jiajun
+  - family-names: Ye
+    given-names: Yinyu
+  - family-names: Ying
+    given-names: Qilong
+  - family-names: Lin
+    given-names: Zehui
+  - family-names: Chang
+    given-names: Ao
+  - family-names: Wang
+    given-names: Yuhao
+  - family-names: Guan
+    given-names: Ling
+  - family-names: Cai
+    given-names: Yan
+  - family-names: Zeng
+    given-names: Fuqiang
+  - family-names: Xu
+    given-names: Xiaohong
+  - family-names: Ran
+    given-names: Haitao
+  - family-names: Xu
+    given-names: Zuofeng
+  - family-names: Chen
+    given-names: Li
+  - family-names: Li
+    given-names: Yingjia
+  - family-names: Shi
+    given-names: Miaoli
+  - family-names: Zhang
+    given-names: Heng
+  - family-names: Ren
+    given-names: Jie
+  - family-names: Zhou
+    given-names: Jianhua
+  - family-names: Qiu
+    given-names: Li
+  - family-names: Ma
+    given-names: Suihong
+  - family-names: Xue
+    given-names: Ensheng
+  - family-names: Ke
+    given-names: Xiaoli
+  - family-names: Xie
+    given-names: Yuhuan
+  - family-names: Liu
+    given-names: Ying
+  - family-names: Zhang
+    given-names: Yuhong
+  - family-names: Zeng
+    given-names: Zhen
+  - family-names: Guan
+    given-names: Ruiqiong
+  - family-names: Luo
+    given-names: Xiao
+  - family-names: Zhang
+    given-names: Yanyan
+  - family-names: Chen
+    given-names: Kairong
+  - family-names: Zheng
+    given-names: Zijie
+  - family-names: Tan
+    given-names: Long
+  - family-names: Yi
+    given-names: Xiuwen
+  - family-names: Liu
+    given-names: Pan
+  - family-names: He
+    given-names: Wen
+  - family-names: Luo
+    given-names: Baoming
+  - family-names: Ni
+    given-names: Dong
+references:
+  - type: software
+    title: "OpenMMLab's Next Generation Video Understanding Toolbox and Benchmark"
+    authors:
+      - name: "MMAction2 Contributors"
+    url: "https://github.com/open-mmlab/mmaction2"

@@ -1,0 +1,6 @@
+numpy<2
+pandas
+pyyaml
+tabulate
+torchmetrics
+tqdm

@@ -1,0 +1,31 @@
+BUV-Net
+Copyright (c) 2026 The BUV-Net Authors (https://github.com/zang0902/BUV-Net)
+
+1. BUV-Net code: GNU General Public License v3.0 (GPL-3.0-only), see LICENSE
+
+  projects/buv_net/                 (except balanced_softmax_loss.py)
+  scripts/experiments/
+  configs/recognition/buv_net/
+  mmaction/datasets/video_keyframe_dataset.py
+  mmaction/engine/hooks/set_dump_feat_path_hook.py
+  mmaction/models/heads/buvnet_head.py
+  mmaction/models/heads/uniformer_head_keyframe.py
+  mmaction/models/recognizers/recognizer3d_keyframe.py
+  mmaction/models/recognizers/recognizer3d_keyframe_attn.py
+  mmaction/models/recognizers/recognizer3d_keyframe_cross_attn.py
+  mmaction/models/recognizers/recognizer3d_keyframe_linear_fusion.py
+
+Some of these files are adapted from MMAction2. The parts taken from MMAction2
+were originally released under the Apache License 2.0, and their notices are kept.
+
+2. All other files: Apache License 2.0, see LICENSES/Apache-2.0.txt
+
+These files come from MMAction2 (Copyright 2018-2019 Open-MMLab), and some of
+them have been modified for BUV-Net.
+
+BUV-Net as a whole, which combines both parts, is distributed under GPL-3.0-only.
+
+The Balanced Softmax Loss (projects/buv_net/balanced_softmax_loss.py and
+mmaction/models/losses/BalancedSoftmaxLoss.py) is adapted from
+https://github.com/jiawei-ren/BalancedMetaSoftmax. The licenses above do not grant
+rights to the parts that belong to its original authors.

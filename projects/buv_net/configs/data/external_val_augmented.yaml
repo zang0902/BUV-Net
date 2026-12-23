@@ -1,0 +1,12 @@
+data:
+  view_num: 1          # Original number of views (single view)
+  external_val_view_num: 1  # Not used for this dataset, but kept for compatibility
+  max_view_num: 5      # After augmentation becomes 5 views
+  num_classes: 2
+  
+  # Only test mode is supported for external validation
+  test_data_path: 'work_dirs/buvnet_external_val_testonly/dump_feats'
+  external_val_data_path: 'work_dirs/buvnet_external_val_testonly/dump_feats'
+  
+  test_label_path: '${BUSV_DATA_ROOT}/labels/test.txt'
+  external_val_label_path: '${BUSV_DATA_ROOT}/labels/test.txt'

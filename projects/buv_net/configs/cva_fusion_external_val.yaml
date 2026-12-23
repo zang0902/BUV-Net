@@ -1,0 +1,7 @@
+model:
+  type: CVAFusionModel
+  in_dim: 768
+  hidden_dim: 1024
+  out_dim: 512
+  num_heads: 4
+  # dropout: 0.3
